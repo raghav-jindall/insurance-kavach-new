@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "functions": {
+    "api/cron.py": {
+      "includeFiles": [
+        "photos/**",
+        "caption.txt"
+      ]
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron",
+      "schedule": "30 3,10,14 * * *"
+    }
+  ]
+}
