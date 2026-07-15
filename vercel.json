@@ -2,10 +2,7 @@
   "version": 2,
   "functions": {
     "api/cron.py": {
-      "includeFiles": [
-        "photos/**",
-        "caption.txt"
-      ]
+      "includeFiles": "{photos/**,caption.txt}"
     }
   },
   "crons": [
